@@ -67,7 +67,7 @@
 
 ---
 
-## 🔥 Contribution Streak
+##  Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Adarsh3070&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Contribution Streak"/>
@@ -75,7 +75,7 @@
 
 ---
 
-## 🎯 My Goals
+##  My Goals
 
 - 📌 Strengthen my programming fundamentals.
 - 📌 Practice Data Structures and Algorithms.
@@ -86,7 +86,7 @@
 
 ---
 
-## 🌱 My Philosophy
+## 
 
 <p align="center">
   <i>"Learn consistently, build patiently, and improve every day."</i>
